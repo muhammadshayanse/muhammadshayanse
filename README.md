@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/muhammadshayanse"><img src="./linkedin.svg" height="44" alt="Linkedin"/></a>
   <a href="https://wa.me/923352697296"><img src="./whatsapp.svg" height="44" alt="Whatsapp"/></a>
   <a href="mailto:muhammadshayanse@gmail.com"><img src="./gmail.svg" height="44" alt="Gmail"/></a>
-  <a href="mailto:muhammadshayanse@gmail.com"><img src="./outlook.svg" height="44" alt="Outlook"/></a>
+  <a href="mailto:muhammadshayanse@outlook.com"><img src="./outlook.svg" height="44" alt="Outlook"/></a>
   <a href="https://github.com/muhammadshayanse"><img src="./github.svg" height="44" alt="Github"/></a>
   <a href="https://www.instagram.com/muhammadshayanse"><img src="./instagram.svg" height="44" alt="Instagram"/></a>
   <a href="https://www.facebook.com/profile.php?id=61597820914658"><img src="./facebook.svg" height="44" alt="Facebook"/></a>
